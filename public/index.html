@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+    <meta name="theme-color" content="#24372a" />
+    <title>Propuesta visual · Complejo Rural Las Perseas</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Ir a la primera pantalla">
+        <span class="brand-mark">LP</span>
+        <span><strong>Las Perseas</strong><small>Propuesta visual</small></span>
+      </a>
+      <span class="prototype-badge"><i></i> Demo visual · no funcional</span>
+    </header>
+
+    <main class="shell">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">Concepto web · vista móvil</p>
+        <h1 id="page-title">Una primera mirada a la posible web de Las Perseas.</h1>
+        <p>Recorre las pantallas para visualizar el estilo, la estructura y la experiencia. Son diseños estáticos: ningún botón realiza reservas ni envía mensajes.</p>
+      </section>
+
+      <section class="viewer" aria-label="Visor de pantallas">
+        <aside class="screen-list" aria-label="Seleccionar pantalla"></aside>
+
+        <div class="stage">
+          <div class="stage-bar">
+            <div>
+              <span class="counter">01 / 05</span>
+              <h2 class="screen-title">Inicio</h2>
+            </div>
+            <div class="view-actions">
+              <button class="icon-button mode-button" type="button" aria-pressed="false" title="Cambiar vista">
+                <span aria-hidden="true">↕</span><span class="button-label">Ver completa</span>
+              </button>
+              <button class="icon-button fullscreen-button" type="button" title="Ampliar pantalla">
+                <span aria-hidden="true">⛶</span><span class="button-label">Ampliar</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="phone-wrap">
+            <button class="nav-arrow previous" type="button" aria-label="Pantalla anterior">‹</button>
+            <div class="phone" tabindex="0" aria-label="Vista en iPhone 17 Pro naranja">
+              <div class="phone-top" aria-hidden="true"><span></span></div>
+              <div class="screen-viewport">
+                <img class="main-screen" src="/screens/01-inicio.png" alt="Pantallazo de la portada propuesta para Las Perseas" />
+              </div>
+            </div>
+            <button class="nav-arrow next" type="button" aria-label="Pantalla siguiente">›</button>
+          </div>
+
+          <p class="hint"><span aria-hidden="true">↕</span> Desliza dentro del móvil para recorrer el pantallazo completo</p>
+        </div>
+      </section>
+
+      <section class="context" aria-label="Alcance de la propuesta">
+        <article><span>01</span><h3>Imagen renovada</h3><p>Un estilo cálido y natural alineado con el entorno rural.</p></article>
+        <article><span>02</span><h3>Alojamiento claro</h3><p>Espacios y apartamentos presentados de forma visual y ordenada.</p></article>
+        <article><span>03</span><h3>Contacto directo</h3><p>WhatsApp como vía sencilla para consultas y reservas directas.</p></article>
+      </section>
+    </main>
+
+    <footer>
+      <span>Propuesta conceptual preparada para Complejo Rural Las Perseas</span>
+      <span class="availability">Vista disponible hasta el domingo 13 de septiembre · 23:59</span>
+    </footer>
+
+    <dialog class="lightbox">
+      <button class="close-lightbox" type="button" aria-label="Cerrar vista ampliada">×</button>
+      <img alt="Pantallazo ampliado" />
+    </dialog>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
